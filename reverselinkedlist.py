@@ -7,10 +7,10 @@ def reverse_linked_list(head):
     prev = None
     curr = head
     while curr:
-        nxt = curr.next
-        curr.next = prev
-        prev = curr
-        curr = nxt
+        nxt = curr.next #save
+        curr.next = prev #reverse
+        prev = curr #move
+        curr = nxt #continue
     return prev
 
 def build_list(values):
